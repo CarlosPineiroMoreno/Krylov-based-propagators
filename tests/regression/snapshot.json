@@ -1,0 +1,197 @@
+{
+ "recorded_from": "06880ac",
+ "pyscf": "2.11.0",
+ "numpy": "2.3.5",
+ "cases": {
+  "chain|cf4_nw|1e-06": {
+   "cost": 504,
+   "steps": 28,
+   "rejections": 2
+  },
+  "chain|cf4_nw|1e-09": {
+   "cost": 2966,
+   "steps": 162,
+   "rejections": 11
+  },
+  "chain|cf6_nw|1e-06": {
+   "cost": 551,
+   "steps": 9,
+   "rejections": 1
+  },
+  "chain|cf6_nw|1e-09": {
+   "cost": 806,
+   "steps": 16,
+   "rejections": 1
+  },
+  "chain|cf8_nw|1e-06": {
+   "cost": 1547,
+   "steps": 8,
+   "rejections": 1
+  },
+  "chain|cf8_nw|1e-09": {
+   "cost": 2722,
+   "steps": 17,
+   "rejections": 2
+  },
+  "chain|magnus4_nw|1e-06": {
+   "cost": 291,
+   "steps": 32,
+   "rejections": 3
+  },
+  "chain|magnus4_nw|1e-09": {
+   "cost": 1455,
+   "steps": 172,
+   "rejections": 4
+  },
+  "chain|magnus4w_nw|1e-06": {
+   "cost": 470,
+   "steps": 32,
+   "rejections": 3
+  },
+  "chain|magnus4w_nw|1e-09": {
+   "cost": 2368,
+   "steps": 173,
+   "rejections": 4
+  },
+  "chain|magnus6_nw|1e-06": {
+   "cost": 1440,
+   "steps": 14,
+   "rejections": 1
+  },
+  "chain|magnus6_nw|1e-09": {
+   "cost": 4648,
+   "steps": 44,
+   "rejections": 3
+  },
+  "chain|cf4_sd|1e-06": {
+   "cost": 973,
+   "steps": 31,
+   "rejections": 1
+  },
+  "chain|cf4_sd|1e-09": {
+   "cost": 5165,
+   "steps": 168,
+   "rejections": 0
+  },
+  "chain|cf6_sd|1e-06": {
+   "cost": 690,
+   "steps": 9,
+   "rejections": 0
+  },
+  "chain|cf6_sd|1e-09": {
+   "cost": 2084,
+   "steps": 23,
+   "rejections": 1
+  },
+  "chain|cf8_sd|1e-06": {
+   "cost": 1896,
+   "steps": 10,
+   "rejections": 0
+  },
+  "chain|cf8_sd|1e-09": {
+   "cost": 4410,
+   "steps": 20,
+   "rejections": 0
+  },
+  "chain|cf8_cheb|1e-08": {
+   "cost": 3876,
+   "steps": 16,
+   "rejections": 0
+  },
+  "chain|dop853|1e-10": {
+   "cost": 398,
+   "steps": 32,
+   "rejections": 0
+  },
+  "chain|trotter1|0.05": {
+   "cost": 100,
+   "steps": 100,
+   "rejections": 0
+  },
+  "chain|trotter2|0.05": {
+   "cost": 100,
+   "steps": 100,
+   "rejections": 0
+  },
+  "n2cas7|cf6_nw|1e-07": {
+   "cost": 1669,
+   "steps": 25,
+   "rejections": 2
+  },
+  "n2cas7|cf6_nw|1e-09": {
+   "cost": 2877,
+   "steps": 51,
+   "rejections": 2
+  },
+  "n2cas7|cf8_nw|1e-07": {
+   "cost": 4194,
+   "steps": 25,
+   "rejections": 2
+  },
+  "n2cas7|cf8_nw|1e-09": {
+   "cost": 6738,
+   "steps": 43,
+   "rejections": 3
+  },
+  "n2cas7|magnus4_nw|1e-07": {
+   "cost": 2271,
+   "steps": 212,
+   "rejections": 6
+  },
+  "n2cas7|magnus4_nw|1e-09": {
+   "cost": 6787,
+   "steps": 669,
+   "rejections": 1
+  },
+  "n2cas7|cf6_sd|1e-07": {
+   "cost": 3356,
+   "steps": 27,
+   "rejections": 0
+  },
+  "n2cas7|cf6_sd|1e-09": {
+   "cost": 6990,
+   "steps": 57,
+   "rejections": 0
+  },
+  "h2|cf6_nw|1e-08": {
+   "cost": 2250,
+   "steps": 105,
+   "rejections": 2
+  },
+  "h2|cf4_nw|1e-08": {
+   "cost": 16012,
+   "steps": 1220,
+   "rejections": 11
+  },
+  "h2|trotter2|0.1": {
+   "cost": 600,
+   "steps": 600,
+   "rejections": 0
+  },
+  "free|nw|1e-09": {
+   "cost": 60,
+   "steps": 3,
+   "rejections": 4
+  },
+  "free|chebyshev|1e-09": {
+   "cost": 36,
+   "steps": 1,
+   "rejections": 0
+  },
+  "h2o_cas|sil|1e-08": {
+   "cost": 184,
+   "steps": 23,
+   "rejections": 0
+  },
+  "h2o_cas|phipm|1e-10": {
+   "cost": 216,
+   "steps": 27,
+   "rejections": 3
+  },
+  "h2o_cas|phipm_adaptive|1e-10": {
+   "cost": 89,
+   "steps": 8,
+   "rejections": 3
+  }
+ }
+}
